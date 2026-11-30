@@ -1,76 +1,90 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#0a0a0a">
   <title>You're in | Heartland Dispatch</title>
+  <meta name="description" content="Welcome to Heartland Dispatch. Here's what happens next.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a0a0a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
+  <script>document.documentElement.className = 'js';</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="/">Heartland Dispatch</a>
     </div>
   </header>
 
-  <main>
-    <div class="wrap center-page" style="max-width: 720px;">
-      <div class="check-badge" aria-hidden="true">&#10003;</div>
-      <h1 class="display" style="font-size: clamp(2rem, 6vw, 3rem); max-width: none;">You're in. Your trial has started.</h1>
-      <p class="lead">Three quick steps and you're covered. We also emailed you these steps with your own number filled in. Can't find it? Search your email for &ldquo;Heartland Dispatch&rdquo; and check Promotions or Spam. You can close this page once you have it.</p>
+  <main id="main">
+    <!-- Confirmation -->
+    <section class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Your free trial has started</p>
+        <h1 class="display">You're in. Your first leads are on the way.</h1>
+        <p class="lead">Thanks for signing up. Over the next 24 hours we'll confirm your county and category, then send your first list, including the openings <strong>already in progress</strong> in your area, so you can start reaching out right away.</p>
+        <p class="cta-note">You won't be charged until your 14-day trial ends. We'll email you before that happens.</p>
+      </div>
+    </section>
 
-      <ol class="todo">
-        <li>
-          <h3>Add this line to your voicemail greeting and website</h3>
-          <p>This is how customers know to use us when you can't pick up.</p>
-          <div class="linebox">
-            <p>&ldquo;For emergencies, call 615-640-8506 and enter our number: <span id="yourNum">[your number]</span>.&rdquo;</p>
-            <button type="button" class="btn btn-ghost btn-sm" id="copyLine">Copy line</button>
-          </div>
-        </li>
-        <li>
-          <h3>Test it from a different phone</h3>
-          <p>Call <strong>615-640-8506</strong>, key in your 10-digit number, and leave a short message. Your phone should ring and an email should arrive with the recording. If anything looks off, reply to our email and we'll fix it.</p>
-        </li>
-        <li>
-          <h3>Save 615-640-8506 in your contacts</h3>
-          <p>So the alert call shows up as &ldquo;Heartland Dispatch&rdquo; and doesn't get mistaken for spam.</p>
-        </li>
-      </ol>
+    <!-- What happens next -->
+    <section class="section" aria-labelledby="next-title">
+      <div class="wrap">
+        <p class="section-label">What happens next</p>
+        <h2 class="title" id="next-title">Three things, in this order.</h2>
 
-      <p class="fineprint">Your card won't be charged for 10 days. To cancel or update your card, use the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a>. To change your phone numbers, email <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a>.</p>
-    </div>
+        <ol class="steps">
+          <li class="step">
+            <h3>We confirm your spot</h3>
+            <p>Within 24 hours, we'll email to confirm your county and category are yours. If another company claimed the same spot moments before you, we'll tell you right away and cancel your trial, at no charge.</p>
+          </li>
+          <li class="step">
+            <h3>You get your first list</h3>
+            <p>Recent restaurants in your county that filed plans, applied for a liquor license, or changed owners, each with a ready-to-send intro for your service.</p>
+          </li>
+          <li class="step">
+            <h3>Then every week</h3>
+            <p>New leads land in your inbox each week. The earlier you reach out, the better your chances: owners usually pick vendors before they open.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- One small thing -->
+    <section class="section" aria-labelledby="inbox-title">
+      <div class="wrap">
+        <div class="price-card">
+          <h2 class="title" id="inbox-title" style="margin-bottom:0">One thing to do now</h2>
+          <p class="sub">Add <strong>coleeritter@gmail.com</strong> to your contacts so your leads don't end up in spam. If you don't see your first email within 24 hours, check your spam or promotions folder, or just reply to your Stripe receipt.</p>
+          <ul class="checks">
+            <li>Trial: 14 days free, then $400/month</li>
+            <li>Reminder email before your trial ends</li>
+            <li>Cancel anytime, no contract</li>
+          </ul>
+          <a class="btn btn-block" href="mailto:coleeritter@gmail.com?subject=Question%20about%20my%20Heartland%20Dispatch%20trial">Email us a question</a>
+          <p class="fineprint">Manage or cancel your subscription anytime on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a> (sign in with the email you used at checkout).</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap">
-      <div><strong>Heartland Dispatch</strong></div>
-      <div><a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> &nbsp;&middot;&nbsp; <a href="/terms.html">Terms</a> &nbsp;&middot;&nbsp; <a href="/privacy.html">Privacy</a></div>
+      <div><strong>Heartland Dispatch</strong><br>New restaurant leads for the vendors who serve them.</div>
+      <div>
+        <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> &nbsp;&middot;&nbsp;
+        <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Manage billing</a> &nbsp;&middot;&nbsp;
+        <a href="/terms.html">Terms</a> &nbsp;&middot;&nbsp;
+        <a href="/privacy.html">Privacy</a>
+      </div>
     </div>
   </footer>
-
-  <script>
-  (function () {
-    // If this browser just filled in the signup form, drop their number into the line.
-    var num = '';
-    try { num = (sessionStorage.getItem('hd_primaryPhone') || '').replace(/\D/g, ''); } catch (e) {}
-    if (num.length === 11 && num.charAt(0) === '1') num = num.slice(1);
-    var shown = num.length === 10 ? num.slice(0, 3) + '-' + num.slice(3, 6) + '-' + num.slice(6) : '';
-    if (shown) document.getElementById('yourNum').textContent = shown;
-
-    document.getElementById('copyLine').addEventListener('click', function () {
-      var text = 'For emergencies, call 615-640-8506 and enter our number: ' + (shown || '[YOUR NUMBER]') + '.';
-      var b = this;
-      function done() { var old = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = old; }, 2000); }
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, done); else done();
-    });
-  })();
-  </script>
 </body>
 </html>
