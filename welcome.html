@@ -1,90 +1,91 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>You're in | Heartland Dispatch</title>
-  <meta name="description" content="Welcome to Heartland Dispatch. Here's what happens next.">
-  <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#0a0a0a">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
-  <script>document.documentElement.className = 'js';</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're in | Heartland Dispatch</title>
+<meta name="description" content="Your Heartland Dispatch trial has started.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#232427;--panel:#2c2d31;--line:#3a3b40;--text:#e6e6e6;--muted:#9a9ba0;--green:#4fb35c;--green-dark:#3f9a4b}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Fira Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--text)}
+  .page{max-width:760px;margin:0 auto;padding:0 22px}
+  header{background:#1b1c1f;border-bottom:1px solid var(--line)}
+  header .page{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .name{font-weight:700;font-size:17px;color:#fff;text-decoration:none;letter-spacing:.2px}
+  header nav a{margin-left:22px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;color:var(--muted)}
+  header nav a:hover{color:#fff}
+  header nav a.trial{color:var(--green)}
+  h1{font-size:30px;line-height:1.3;margin:48px 0 18px;font-weight:600;color:#fff}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#fff;margin:56px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 16px}
+  .button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;padding:12px 18px;border-radius:3px;margin:6px 0 10px}
+  .button:hover{background:var(--green-dark)}
+  .small{font-size:13px;color:var(--muted)}
+  .sample{border:1px solid var(--line);border-radius:3px;margin:16px 0 8px;display:block;max-width:100%;height:auto}
+  ul{list-style:none;padding:0;margin:0 0 16px}
+  li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+  .faq h3{font-size:15px;font-weight:600;color:#fff;margin:26px 0 6px}
+  .faq p{color:#c9c9cc}
+  footer{background:var(--panel);margin-top:72px}
+  footer .page{padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--muted)}
+  footer a{margin-right:18px;color:#d0d0d3;text-decoration:none}
+  footer a:hover{color:#fff}
+  @media (max-width:600px){h1{font-size:25px;margin-top:32px} header nav a:not(.trial){display:none}}
+  .legal h2{margin-top:40px}
+  .legal ul{list-style:disc;padding-left:20px}
+  .legal li{border:0;padding:4px 0;font-weight:400}
+  .note{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:16px 18px;margin:0 0 24px}
+  .steps{list-style:none;padding:0;counter-reset:s}
+  .steps li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:400}
+  .steps strong{color:#fff}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">Heartland Dispatch</a>
-    </div>
-  </header>
+<header>
+  <div class="page">
+    <a class="name" href="/">Heartland Dispatch</a>
+    
+  </div>
+</header>
 
-  <main id="main">
-    <!-- Confirmation -->
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">Your free trial has started</p>
-        <h1 class="display">You're in. Your first leads are on the way.</h1>
-        <p class="lead">Thanks for signing up. Over the next 24 hours we'll confirm your county and category, then send your first list, including the openings <strong>already in progress</strong> in your area, so you can start reaching out right away.</p>
-        <p class="cta-note">You won't be charged until your 14-day trial ends. We'll email you before that happens.</p>
-      </div>
-    </section>
+<main class="page legal">
 
-    <!-- What happens next -->
-    <section class="section" aria-labelledby="next-title">
-      <div class="wrap">
-        <p class="section-label">What happens next</p>
-        <h2 class="title" id="next-title">Three things, in this order.</h2>
+  <h1>You're in. Your free trial has started.</h1>
+  <p>Thanks for signing up. Within one business day we'll confirm your county and trade, then send your first email. It includes the new permits from roughly the last 90 days, so you have restaurants to contact right away.</p>
+  <p class="small">You won't be charged until your 14-day trial ends, and we'll email you before that happens.</p>
 
-        <ol class="steps">
-          <li class="step">
-            <h3>We confirm your spot</h3>
-            <p>Within 24 hours, we'll email to confirm your county and category are yours. If another company claimed the same spot moments before you, we'll tell you right away and cancel your trial, at no charge.</p>
-          </li>
-          <li class="step">
-            <h3>You get your first list</h3>
-            <p>Recent restaurants in your county that filed plans, applied for a liquor license, or changed owners, each with a ready-to-send intro for your service.</p>
-          </li>
-          <li class="step">
-            <h3>Then every week</h3>
-            <p>New leads land in your inbox each week. The earlier you reach out, the better your chances: owners usually pick vendors before they open.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+  <h2>What happens next</h2>
+  <ol class="steps">
+    <li><strong>We confirm your spot.</strong> Each county is sold to one company per trade. If someone in your trade took your county just before you, we'll tell you and cancel your trial at no charge.</li>
+    <li><strong>You get your first list.</strong> Recent new restaurants and ownership changes in your county, each with the address, the phone number when the record has one, and a short message you can send.</li>
+    <li><strong>Then every Monday.</strong> New permits from the week before arrive in your inbox. Reach out early: new owners usually choose their vendors before or right after they open.</li>
+  </ol>
 
-    <!-- One small thing -->
-    <section class="section" aria-labelledby="inbox-title">
-      <div class="wrap">
-        <div class="price-card">
-          <h2 class="title" id="inbox-title" style="margin-bottom:0">One thing to do now</h2>
-          <p class="sub">Add <strong>coleeritter@gmail.com</strong> to your contacts so your leads don't end up in spam. If you don't see your first email within 24 hours, check your spam or promotions folder, or just reply to your Stripe receipt.</p>
-          <ul class="checks">
-            <li>Trial: 14 days free, then $400/month</li>
-            <li>Reminder email before your trial ends</li>
-            <li>Cancel anytime, no contract</li>
-          </ul>
-          <a class="btn btn-block" href="mailto:coleeritter@gmail.com?subject=Question%20about%20my%20Heartland%20Dispatch%20trial">Email us a question</a>
-          <p class="fineprint">Manage or cancel your subscription anytime on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a> (sign in with the email you used at checkout).</p>
-        </div>
-      </div>
-    </section>
-  </main>
+  <h2>One thing to do now</h2>
+  <p>Add <strong>cole@heartlanddispatch.app</strong> to your contacts so the feed doesn't land in spam. If you don't see your first email within one business day, check your spam or promotions folder, or reply to your Stripe receipt.</p>
+  <ul>
+    <li>14 days free, then $400 a month</li>
+    <li>Reminder email before your trial ends</li>
+    <li>Cancel anytime on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a>, no contract</li>
+  </ul>
+  <a class="button" href="mailto:cole@heartlanddispatch.app?subject=Question%20about%20my%20trial">Email us a question</a>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div><strong>Heartland Dispatch</strong><br>New restaurant leads for the vendors who serve them.</div>
-      <div>
-        <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> &nbsp;&middot;&nbsp;
-        <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Manage billing</a> &nbsp;&middot;&nbsp;
-        <a href="/terms.html">Terms</a> &nbsp;&middot;&nbsp;
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
-  </footer>
+</main>
+
+<footer>
+  <div class="page">
+    <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a>
+    <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Billing</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/privacy.html">Privacy</a>
+  </div>
+</footer>
+
 </body>
 </html>
