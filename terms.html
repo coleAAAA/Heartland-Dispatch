@@ -1,97 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Terms of Service for Heartland Dispatch.">
-  <meta name="theme-color" content="#0a0a0a">
-  <title>Terms of Service | Heartland Dispatch</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service | Heartland Dispatch</title>
+<meta name="description" content="Terms of Service for Heartland Dispatch.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#232427;--panel:#2c2d31;--line:#3a3b40;--text:#e6e6e6;--muted:#9a9ba0;--green:#4fb35c;--green-dark:#3f9a4b}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Fira Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--text)}
+  .page{max-width:760px;margin:0 auto;padding:0 22px}
+  header{background:#1b1c1f;border-bottom:1px solid var(--line)}
+  header .page{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .name{font-weight:700;font-size:17px;color:#fff;text-decoration:none;letter-spacing:.2px}
+  header nav a{margin-left:22px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;color:var(--muted)}
+  header nav a:hover{color:#fff}
+  header nav a.trial{color:var(--green)}
+  h1{font-size:30px;line-height:1.3;margin:48px 0 18px;font-weight:600;color:#fff}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#fff;margin:56px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 16px}
+  .button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;padding:12px 18px;border-radius:3px;margin:6px 0 10px}
+  .button:hover{background:var(--green-dark)}
+  .small{font-size:13px;color:var(--muted)}
+  .sample{border:1px solid var(--line);border-radius:3px;margin:16px 0 8px;display:block;max-width:100%;height:auto}
+  ul{list-style:none;padding:0;margin:0 0 16px}
+  li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+  .faq h3{font-size:15px;font-weight:600;color:#fff;margin:26px 0 6px}
+  .faq p{color:#c9c9cc}
+  footer{background:var(--panel);margin-top:72px}
+  footer .page{padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--muted)}
+  footer a{margin-right:18px;color:#d0d0d3;text-decoration:none}
+  footer a:hover{color:#fff}
+  @media (max-width:600px){h1{font-size:25px;margin-top:32px} header nav a:not(.trial){display:none}}
+  .legal h2{margin-top:40px}
+  .legal ul{list-style:disc;padding-left:20px}
+  .legal li{border:0;padding:4px 0;font-weight:400}
+  .note{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:16px 18px;margin:0 0 24px}
+  .steps{list-style:none;padding:0;counter-reset:s}
+  .steps li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:400}
+  .steps strong{color:#fff}
+</style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">Heartland Dispatch</a>
-      <nav class="nav" aria-label="Main"><a href="/">&larr; Back to site</a></nav>
-    </div>
-  </header>
-  <main class="legal">
-    <h1>Terms of Service</h1>
-    <p class="date">Last updated November 2026</p>
-    <div class="summary"><p><strong>The short version:</strong> Heartland Dispatch offers two services. The <strong>call-capture line</strong> takes voicemail-style messages for trade contractors and alerts them by phone and email. It is not a 911 service and cannot guarantee delivery; the 10-day trial converts to $250/month unless you cancel, and calls are recorded with notice. The <strong>Restaurant Dispatch</strong> is a subscription feed of restaurant license activity compiled from state public records. We pass records along as published, you use them lawfully and within your own company, and you can cancel anytime.</p></div>
 
-    <p>These Terms govern your use of the Heartland Dispatch website and its services: the automated call-capture service and the Restaurant Dispatch data feed (each a &ldquo;Service&rdquo;). Sections 1, 2 and 4 through 7 apply to the call-capture service, section 8 applies to the Restaurant Dispatch, and the rest apply to both. By starting a trial, subscribing, or using a Service you agree to them. If you do not agree, do not use the Service.</p>
+<header>
+  <div class="page">
+    <a class="name" href="/">Heartland Dispatch</a>
+    <nav><a href="/">Back to site</a></nav>
+  </div>
+</header>
 
-    <h2>1. What the call-capture service does</h2>
-    <p>Heartland Dispatch provides a phone number that answers calls, asks the caller for a contractor&rsquo;s phone number, records a short voice message, and then places an alert call to the contractor&rsquo;s designated phone number(s) and emails the contractor a link to the recording. The Service is a message-capture and notification tool for trade contractors.</p>
+<main class="page legal">
 
-    <h2>2. Not an emergency service</h2>
-    <p><strong>The Service is not a 911 or emergency response service.</strong> It does not dispatch emergency responders and does not guarantee that a contractor will see, hear, or respond to an alert. Anyone facing a life-threatening emergency, fire, gas leak, or other danger should hang up and call 911. Contractors should not describe the Service to their customers as an emergency service.</p>
+  <h1>Terms of Service</h1>
+  <p class="small">Last updated December 2026</p>
 
-    <h2>3. Accounts and eligibility</h2>
-    <p>You must be at least 18 and authorized to act for the business you register. You agree to provide accurate information (company name, email, and phone numbers) and to keep it current. You are responsible for confirming that every phone number you register belongs to you or to someone who has agreed to receive alert calls.</p>
+  <div class="note"><p style="margin:0"><strong>The short version:</strong> Heartland Dispatch emails you a weekly list of new restaurant permits and ownership changes in your county, taken from public health-permit records. We pass the records on as published and can't promise they're complete or correct. Each county is sold to one company per trade. The first 14 days are free, then it's $400 a month until you cancel, which you can do online at any time. Use the list inside your own company and follow the laws on contacting businesses.</p></div>
 
-    <h2>4. Free trial, billing, and cancellation (call-capture service)</h2>
-    <ul>
-      <li>New accounts receive a 10-day free trial. Unless you cancel before the trial ends, your payment method will be charged the then-current price (currently $250 per month) and every month after that until you cancel.</li>
-      <li>Payments are processed by Stripe. We do not store your card number.</li>
-      <li>You may cancel at any time on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a> or by emailing <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> from the email address on your account. Cancellation takes effect at the end of the current billing period, and the Service remains available until then. Fees already paid are not refunded except where required by law.</li>
-      <li>If a payment fails or your subscription ends, we may suspend the Service for your account, which means callers entering your number will not be connected to your alerts.</li>
-      <li>We may change pricing with at least 30 days&rsquo; notice before your next billing date.</li>
-    </ul>
+  <p>These terms cover the Heartland Dispatch website and its weekly restaurant feed (the "Service"). By starting a trial, subscribing or using the Service, you agree to them. If you don't agree, please don't use the Service.</p>
 
-    <h2>5. Call recording and legal compliance</h2>
-    <p>Calls to the dispatch line are recorded. The line plays a recording notice before recording begins, and callers who continue consent to the recording. Laws on recording and notifying callers differ by state, and some require every party&rsquo;s consent. <strong>You are responsible for making sure your own use of the Service, including how you forward or instruct customers to use it, complies with all laws that apply to your business and your customers</strong>, including call-recording, telemarketing, and consumer-protection laws.</p>
-    <p>You agree not to use the Service for unlawful, harassing, deceptive, or abusive purposes, to send unsolicited marketing calls, or to impersonate another person or business.</p>
+  <h2>1. What the Service is</h2>
+  <p>Each week we email subscribers the food establishments that received a new health permit in their county, including new restaurants and restaurants that changed owners. Each entry includes what the public record lists, such as the business name, address, permit date, facility type and phone number when one is listed, along with a suggested introduction message. Your first email includes recent permits from roughly the last 90 days.</p>
 
-    <h2>6. Alert delivery and availability</h2>
-    <p>Alerts depend on third-party services, including telephone carriers, voicemail systems, email providers, and cloud hosting. Calls may be delayed, blocked, labeled as spam, sent to voicemail, or not delivered. Emails may be filtered. We ask contractors to save the dispatch number in their contacts, but we cannot promise delivery. We aim to keep the Service available, but we do not promise uninterrupted or error-free operation, and we may perform maintenance or make changes at any time.</p>
+  <h2>2. Where the information comes from</h2>
+  <p>The Service is compiled from public records published by county and state health departments. We don't create or verify those records, and agencies update them on their own schedules. Records can be late, incomplete or wrong at the source. Please check anything important before relying on it.</p>
 
-    <h2>7. Your content and our license</h2>
-    <p>Recordings and caller details captured through your line are provided to you for your business use. You grant us the limited right to store, process, and transmit them to provide the Service. You are responsible for how you use and store recordings after you receive them.</p>
+  <h2>3. One company per trade per county</h2>
+  <p>Each county is offered to one subscribing company per trade, for example one hood cleaning company in Wake County. While your subscription is active, we won't sell the same county's feed to another company in the same trade. This applies only to our Service: the underlying records are public, and other companies may find the same information elsewhere. If your trade in your county was already taken when you signed up, we'll tell you within one business day and cancel your trial at no charge. If you cancel, your spot becomes available to others.</p>
 
-    <h2>8. Restaurant Dispatch (data feed)</h2>
-    <p>The Restaurant Dispatch (the &ldquo;Dispatch&rdquo;) is an email feed of restaurant and alcoholic beverage license activity, such as new licenses, changes in ownership, closings, and license status changes, for the counties and signals you choose, delivered with a spreadsheet of the records.</p>
-    <ul>
-      <li><strong>Where the data comes from.</strong> The Dispatch is compiled from public records published by state licensing agencies. We do not create or verify those records, and agencies may update them on their own schedules.</li>
-      <li><strong>No guarantee of accuracy.</strong> Records can be late, incomplete, or wrong at the source. The Dispatch is provided &ldquo;as is,&rdquo; without warranties of accuracy, completeness, or timeliness. Check anything important against the source before relying on it.</li>
-      <li><strong>Information only.</strong> The Dispatch is an information service. We are not a business broker, real estate broker, or agent for any party; we do not participate in, negotiate, or arrange any transaction; and we receive no compensation based on any sale, lease, or transfer.</li>
-      <li><strong>How you use it.</strong> You are responsible for following all laws that apply when you contact a business or person, including laws on commercial email, calls, and texts (such as CAN-SPAM and the TCPA) and any state rules on soliciting. The Dispatch is not a consumer report and may not be used to decide anyone&rsquo;s eligibility for credit, insurance, employment, housing, or any other purpose covered by the Fair Credit Reporting Act. Do not use it to harass anyone.</li>
-      <li><strong>For your organization only.</strong> Your subscription covers use within your own company. You may not resell, republish, or redistribute the Dispatch or its spreadsheets outside your company.</li>
-      <li><strong>Billing and cancellation.</strong> Plans are billed monthly or yearly in advance through Stripe at the price shown at checkout, and renew automatically until canceled. You can cancel anytime on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a> or by email. Canceling stops the next renewal; the current period is not refunded except where required by law. We may change pricing with at least 30 days&rsquo; notice before your next renewal.</li>
-      <li><strong>Changes to coverage.</strong> State agencies sometimes change or stop publishing their data. If a source you rely on stops or changes, we will tell you, and you may cancel.</li>
-    </ul>
+  <h2>4. Accounts</h2>
+  <p>You must be at least 18 and authorized to act for the business you sign up. Please give accurate information, including the county and trade you choose, and keep your email address current so you receive the feed.</p>
 
-    <h2>9. Disclaimer of warranties</h2>
-    <p>THE SERVICE IS PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE.&rdquo; TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT GUARANTEE ANY NUMBER OF JOBS, LEADS, SALES, OR REVENUE FROM USE OF ANY SERVICE.</p>
+  <h2>5. Free trial, billing and cancellation</h2>
+  <ul>
+    <li>New subscriptions start with a 14-day free trial. A card is required to start. Unless you cancel before the trial ends, your card will be charged the price shown at checkout (currently $400 per month) and then monthly until you cancel.</li>
+    <li>We'll email you before your trial ends.</li>
+    <li>Payments are processed by Stripe. We never see or store your full card number.</li>
+    <li>You can cancel at any time on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a>, using the email you signed up with, or by emailing <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a>. Cancellation stops the next charge, and the Service continues until the end of the period you've paid for. Payments already made aren't refunded except where the law requires.</li>
+    <li>If a payment fails, we may pause the Service until it's resolved.</li>
+    <li>We may change the price with at least 30 days' notice before your next billing date.</li>
+  </ul>
 
-    <h2>10. Limitation of liability</h2>
-    <p>TO THE FULLEST EXTENT PERMITTED BY LAW, HEARTLAND DISPATCH WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, LOST JOBS, OR LOST DATA, ARISING FROM THE SERVICE, INCLUDING MISSED OR DELAYED ALERTS OR INACCURATE, LATE, OR MISSING PUBLIC RECORDS. OUR TOTAL LIABILITY FOR ANY CLAIM WILL NOT EXCEED THE AMOUNT YOU PAID US IN THE THREE MONTHS BEFORE THE CLAIM AROSE. Some places do not allow certain limits, so these limits apply only as far as the law allows.</p>
+  <h2>6. How you may use the information</h2>
+  <ul>
+    <li><strong>For your company only.</strong> Your subscription covers use within your own company. You may not resell, republish or share the feed outside your company.</li>
+    <li><strong>Follow the law when you reach out.</strong> You're responsible for following the laws that apply when you contact a business or person, including laws on commercial email, calls and texts (such as CAN-SPAM and the TCPA) and any state or local rules on soliciting.</li>
+    <li><strong>Not a consumer report.</strong> The Service may not be used to decide anyone's eligibility for credit, insurance, employment, housing or any other purpose covered by the Fair Credit Reporting Act.</li>
+    <li><strong>No harassment.</strong> Don't use the information to harass, deceive or pressure anyone.</li>
+  </ul>
 
-    <h2>11. Indemnity</h2>
-    <p>You agree to defend and hold harmless Heartland Dispatch from claims arising from your use of the Service in violation of these Terms or applicable law, including claims about how you use recordings, contact customers, or use information from the Restaurant Dispatch.</p>
+  <h2>7. Results</h2>
+  <p>The Service gives you information about new restaurants. We don't promise any number of permits in a given week, and we don't promise you'll win any accounts, jobs or revenue from it.</p>
 
-    <h2>12. Suspension and termination</h2>
-    <p>We may suspend or end the Service if you breach these Terms, if payment fails, or if we reasonably believe the Service is being misused. You may stop using the Service at any time.</p>
+  <h2>8. Changes to coverage</h2>
+  <p>Health departments sometimes change or stop publishing their records. If a source for your county stops or changes in a way that affects your feed, we'll tell you, and you may cancel.</p>
 
-    <h2>13. Changes to these Terms</h2>
-    <p>We may update these Terms from time to time. If a change is material we will notify you by email or on the website. Continuing to use the Service after a change means you accept the updated Terms.</p>
+  <h2>9. Disclaimer of warranties</h2>
+  <p>THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE." TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING ACCURACY, COMPLETENESS, TIMELINESS, MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.</p>
 
-    <h2>14. Governing law and disputes</h2>
-    <p>These Terms are governed by the laws of the U.S. state in which Heartland Dispatch is based, without regard to conflict-of-law rules. Any dispute will be brought in the state or federal courts located in that state, and you consent to that jurisdiction, except where your local consumer or business laws require otherwise. Before any formal dispute, please email us so we can try to resolve it informally.</p>
+  <h2>10. Limitation of liability</h2>
+  <p>TO THE FULLEST EXTENT PERMITTED BY LAW, HEARTLAND DISPATCH WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, LOST BUSINESS OR LOST DATA, ARISING FROM THE SERVICE, INCLUDING LATE, MISSING OR INACCURATE PUBLIC RECORDS OR UNDELIVERED EMAILS. OUR TOTAL LIABILITY FOR ANY CLAIM WILL NOT EXCEED THE AMOUNT YOU PAID US IN THE THREE MONTHS BEFORE THE CLAIM AROSE. Some places don't allow certain limits, so these apply only as far as the law allows.</p>
 
-    <h2>15. Contact</h2>
-    <p>Questions about these Terms: <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a>.</p>
-  </main>
-  <footer class="site-footer">
-    <div class="wrap">
-      <div><strong>Heartland Dispatch</strong></div>
-      <div><a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> &nbsp;&middot;&nbsp; <a href="/restaurants.html">Restaurant feed</a> &nbsp;&middot;&nbsp; <a href="/terms.html">Terms</a> &nbsp;&middot;&nbsp; <a href="/privacy.html">Privacy</a></div>
-    </div>
-  </footer>
+  <h2>11. Indemnity</h2>
+  <p>You agree to defend and hold harmless Heartland Dispatch from claims arising from your use of the Service in breach of these terms or the law, including claims about how you contacted a business or person.</p>
+
+  <h2>12. Suspension and termination</h2>
+  <p>We may suspend or end your access if you breach these terms, if payment fails, or if we reasonably believe the Service is being misused. You may stop using the Service at any time.</p>
+
+  <h2>13. Changes to these terms</h2>
+  <p>We may update these terms from time to time. If a change is significant, we'll tell you by email or on the website. Continuing to use the Service after a change means you accept the updated terms.</p>
+
+  <h2>14. Governing law and disputes</h2>
+  <p>These terms are governed by the laws of the U.S. state where Heartland Dispatch is based, without regard to conflict-of-law rules. Any dispute will be brought in the state or federal courts in that state, except where your local laws require otherwise. Before any formal dispute, please email us so we can try to resolve it.</p>
+
+  <h2>15. Contact</h2>
+  <p>Questions about these terms: <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a></p>
+
+</main>
+
+<footer>
+  <div class="page">
+    <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a>
+    <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Billing</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/privacy.html">Privacy</a>
+  </div>
+</footer>
+
 </body>
 </html>
