@@ -1,197 +1,157 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Heartland Dispatch | New restaurant leads, before the doors open</title>
-  <meta name="description" content="Every new restaurant in your county, months before opening, while the owner is still picking vendors. One vendor per category per county. 14-day free trial.">
-  <meta name="theme-color" content="#0a0a0a">
-  <meta property="og:title" content="Heartland Dispatch: new restaurant leads, before the doors open">
-  <meta property="og:description" content="Weekly alerts on restaurants opening or changing owners in your county. One vendor per category per county.">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='white' stroke-width='3.5' fill='none'/%3E%3C/svg%3E">
-  <script>document.documentElement.className = 'js';</script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heartland Dispatch | New restaurant permits in your county, sent weekly</title>
+<meta name="description" content="Every Monday we email you the restaurants that got a new health permit in your county. For hood cleaners, linen services, pest control and other restaurant vendors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#232427;--panel:#2c2d31;--line:#3a3b40;--text:#e6e6e6;--muted:#9a9ba0;--green:#4fb35c;--green-dark:#3f9a4b}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Fira Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--text)}
+  .page{max-width:760px;margin:0 auto;padding:0 22px}
+  header{background:#1b1c1f;border-bottom:1px solid var(--line)}
+  header .page{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .name{font-weight:700;font-size:17px;color:#fff;text-decoration:none;letter-spacing:.2px}
+  header nav a{margin-left:22px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;color:var(--muted)}
+  header nav a:hover{color:#fff}
+  header nav a.trial{color:var(--green)}
+  h1{font-size:30px;line-height:1.3;margin:48px 0 18px;font-weight:600;color:#fff}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#fff;margin:56px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 16px}
+  .button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;padding:12px 18px;border-radius:3px;margin:6px 0 10px}
+  .button:hover{background:var(--green-dark)}
+  .small{font-size:13px;color:var(--muted)}
+  .sample{border:1px solid var(--line);border-radius:3px;margin:16px 0 8px;display:block;max-width:100%;height:auto}
+  ul{list-style:none;padding:0;margin:0 0 16px}
+  li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+  .faq h3{font-size:15px;font-weight:600;color:#fff;margin:26px 0 6px}
+  .faq p{color:#c9c9cc}
+  footer{background:var(--panel);margin-top:72px}
+  footer .page{padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--muted)}
+  footer a{margin-right:18px;color:#d0d0d3;text-decoration:none}
+  footer a:hover{color:#fff}
+  @media (max-width:600px){h1{font-size:25px;margin-top:32px} header nav a:not(.trial){display:none}}
+  .signup{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:18px 20px;margin:28px 0 8px}
+  .signup label{display:block;margin-bottom:12px}
+  .signup .row{display:flex;gap:8px;flex-wrap:wrap}
+  .signup input[type=email]{flex:1;min-width:200px;background:var(--bg);border:1px solid var(--line);color:var(--text);font:inherit;padding:10px 12px;border-radius:3px}
+  .signup input[type=email]:focus{outline:none;border-color:var(--green)}
+  .signup button{background:transparent;border:1px solid var(--green);color:var(--green);font:inherit;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;padding:10px 16px;border-radius:3px;cursor:pointer}
+  .signup button:hover{background:var(--green);color:#fff}
+  .signup .small{margin:10px 0 0}
+  .hp{position:absolute;left:-9999px}
+</style>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-header">
-    <div class="wrap">
-      <a class="brand" href="/">Heartland Dispatch</a>
-      <nav class="nav" aria-label="Main">
-        <a class="nav-link" href="#how">How it works</a>
-        <a class="nav-link" href="#sample">See a lead</a>
-        <a class="nav-link" href="#pricing">Pricing</a>
-        <a class="nav-link" href="#faq">FAQ</a>
-        <!-- CHECKOUT: every "Start free trial" button goes to the existing restaurant signup page, so the working Stripe checkout is reused. -->
-        <a class="btn btn-sm" href="/restaurants.html">Start free trial</a>
-      </nav>
+<header>
+  <div class="page">
+    <a class="name" href="/">Heartland Dispatch</a>
+    <nav>
+      <a href="#price">Price</a>
+      <a href="#questions">Questions</a>
+      <!-- Replace STRIPE_PAYMENT_LINK with your Stripe Payment Link (3 places on this page) -->
+      <a class="trial" href="STRIPE_PAYMENT_LINK">Start free trial</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page">
+
+  <h1>A weekly list of new restaurants in your county, for the companies that service them.</h1>
+
+  <p>Every Monday we email you the restaurants that got a new health permit in your county the week before. That includes brand-new restaurants and restaurants that just changed owners. Each one comes with the address, the phone number when there is one, and a short message you can send them.</p>
+
+  <p>We only sell each county to one company per trade. If you clean hoods in a county and sign up, no other hood cleaner gets that county's list from us.</p>
+
+  <p>We start with counties that publish their permit records online. <a href="#counties">See which counties are open</a>.</p>
+
+  <a class="button" href="STRIPE_PAYMENT_LINK">Start a 14-day free trial</a>
+  <p class="small">$400 a month after the trial. You can cancel online at any time.</p>
+
+  <form class="signup" id="newsletter" action="/api/subscribe" method="post">
+    <label for="nl-email"><strong>Not ready yet?</strong> Get the free monthly roundup: how many restaurants opened in Wake County last month, a few examples, and which trade spots are still open.</label>
+    <div class="row">
+      <input id="nl-email" type="email" name="email" placeholder="you@company.com" required autocomplete="email">
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Send it to me</button>
     </div>
-  </header>
+    <p class="small">Once a month. Unsubscribe anytime.</p>
+  </form>
 
-  <main id="main">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="wrap">
-        <p class="eyebrow">For hood cleaners, linen services, POS, pest control, insurance &amp; other restaurant vendors</p>
-        <h1 class="display">Know about new restaurants before the doors open.</h1>
-        <p class="lead">Every week, you get the restaurants in your county that just filed plans, applied for a liquor license, or changed owners, <strong>while the owner is still picking vendors</strong>. And you're the only company in your category that gets them from us.</p>
-        <div class="cta-row">
-          <a class="btn" id="heroCta" href="/restaurants.html">Start 14-day free trial</a>
-          <a class="btn btn-ghost" href="#sample">See a sample lead</a>
-        </div>
-        <p class="cta-note">Card required, not charged for 14 days. We email you 3 days before your trial ends. No contract. Cancel anytime online.</p>
+  <h2>What the email looks like</h2>
+  <p>This is a real example, from Wake County, North Carolina permits in September 2026. Phone numbers are hidden here. Subscribers get them in full.</p>
+  <img class="sample" src="email-sample.png" alt="Example of the weekly email: four new restaurant permits in Wake County, each with an address, phone number and a short message for a hood cleaning company" width="700">
 
-        <div class="proof" role="list">
-          <div role="listitem"><b>Months early</b><span>From plan filings, before construction</span></div>
-          <div role="listitem"><b>1 per county</b><span>One vendor per category</span></div>
-          <div role="listitem"><b>Weekly</b><span>Straight to your inbox</span></div>
-        </div>
-      </div>
-    </section>
+  <!--
+    PHOTOS (recommended): add 2 or 3 of your own photos here, for example a Raleigh restaurant front,
+    a "coming soon" sign, or a kitchen hood. Put the files next to this page and uncomment:
 
-    <!-- How it works -->
-    <section class="section" id="how" aria-labelledby="how-title">
-      <div class="wrap">
-        <p class="section-label">How it works</p>
-        <h2 class="title" id="how-title">Claim your county. Get the list. Get there first.</h2>
-        <p class="sub">Most new restaurants pick their vendors before they open. By the time they show up on Google Maps, the decisions are made.</p>
+    <img src="photo-1.jpg" alt="Describe what's in the photo" style="width:100%;height:auto;border-radius:4px;margin:24px 0 0">
+  -->
 
-        <ol class="steps">
-          <li class="step">
-            <h3>Claim your spot</h3>
-            <p>Pick your county and your category. If the spot is open, it's yours. Nobody else in your category gets these leads from us while you're subscribed.</p>
-          </li>
-          <li class="step">
-            <h3>Get your weekly list</h3>
-            <p>New restaurants from public plan filings, liquor license applications and ownership changes: name, address, stage, and the business phone when we have it. On day one you also get the recent openings already in progress.</p>
-          </li>
-          <li class="step">
-            <h3>Reach them first</h3>
-            <p>Each lead comes with a short, ready-to-send intro written for your service. Edit it, send it, and win the account before anyone else knows the place exists.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
+  <h2>Who it's for</h2>
+  <p>Companies that do recurring work for restaurants, such as:</p>
+  <ul>
+    <li>Hood and exhaust cleaning</li>
+    <li>Linen, uniform and mat service</li>
+    <li>Pest control</li>
+    <li>Grease trap pumping</li>
+    <li>Restaurant insurance</li>
+    <li>Refrigeration and kitchen equipment repair</li>
+  </ul>
+  <p>New restaurants need these services set up, and new owners often switch providers. The list tells you who to call while they are still choosing.</p>
 
-    <!-- Sample lead -->
-    <section class="section" id="sample" aria-labelledby="sample-title">
-      <div class="wrap">
-        <p class="section-label">See a lead</p>
-        <h2 class="title" id="sample-title">What lands in your inbox.</h2>
-        <p class="sub">Example only. Real leads come from your county's public records.</p>
+  <h2 id="price">Price</h2>
+  <p class="price">$400 a month for one county and one trade. The first 14 days are free. You enter a card to start, and we email you before the trial ends so you are never charged by surprise.</p>
+  <p>Your first email includes the last 90 days of permits, so you have people to call right away.</p>
+  <a class="button" href="STRIPE_PAYMENT_LINK">Start a 14-day free trial</a>
 
-        <div class="demo">
-          <div class="panel">
-            <div class="panel-head"><span>Weekly alert: Contra Costa County, hood cleaning</span></div>
-            <div class="convo">
-              <div class="msg sys show"><span class="who">New build &middot; Plans filed</span>&ldquo;Example Taqueria&rdquo;, 1234 Main St, Walnut Creek. Full commercial kitchen. Plans under county review, construction next. <strong>Estimated opening: 3 to 5 months.</strong></div>
-              <div class="msg sys show"><span class="who">Ownership change</span>&ldquo;Example Diner&rdquo;, 55 Oak Ave, Concord. New owner applying for their own health permit. New owners often re-pick their vendors.</div>
-              <div class="msg sys show"><span class="who">Liquor license applied</span>&ldquo;Example Bistro&rdquo;, 900 Elm Rd, Pleasant Hill. Restaurant liquor license applied for. Usually 2 to 6 months from opening.</div>
-            </div>
-          </div>
+  <!--
+    FOUNDER NOTE (recommended): two or three sentences in your own words. Who you are, why you
+    started this, and that you answer email yourself. Uncomment and replace:
 
-          <div class="side-stack">
-            <div class="alert-card show">
-              <h4>Ready-to-send intro</h4>
-              <p class="small">&ldquo;Hi, congrats on the new location on Main St. When your hood system goes in, you'll need it cleaned and certified before inspection. We do that for restaurants across Contra Costa. Happy to quote before you open.&rdquo;</p>
-            </div>
-            <div class="alert-card show">
-              <h4>Your spot</h4>
-              <p class="big">Contra Costa &middot; Hood cleaning</p>
-              <p class="small">Exclusive to you while you're subscribed.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <h2>Who runs this</h2>
+    <p>[Your words here.]</p>
+    <p>[Your name]<br><a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a></p>
+  -->
 
-    <!-- Pricing -->
-    <section class="section" id="pricing" aria-labelledby="price-title">
-      <div class="wrap">
-        <div class="price-card">
-          <span class="trial-badge">14-day free trial</span>
-          <h2 class="title" id="price-title" style="margin-bottom:0">One county. One category. All yours.</h2>
-          <!-- PRICE: make sure this matches the price set in your Stripe checkout. -->
-          <p class="price">$400<span> / month</span></p>
-          <ul class="checks">
-            <li>Weekly alerts on new restaurants in your county</li>
-            <li>Plan filings, liquor license applications and ownership changes</li>
-            <li>Recent openings already in progress, sent on day one</li>
-            <li>A ready-to-send intro with every lead</li>
-            <li>Exclusive: no one else in your category gets your county from us</li>
-          </ul>
-          <p class="roi"><strong>The math:</strong> one new restaurant account is often worth thousands a year. Win one every few months and it pays for itself.</p>
-          <a class="btn btn-block" href="/restaurants.html">Start 14-day free trial</a>
-          <p class="fineprint">Card required, not charged for 14 days. We remind you 3 days before the trial ends. Cancel anytime on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a>, or email <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a>.</p>
-        </div>
-      </div>
-    </section>
+  <div class="faq" id="questions">
+    <h2>Questions</h2>
 
-    <!-- FAQ -->
-    <section class="section" id="faq" aria-labelledby="faq-title">
-      <div class="wrap">
-        <p class="section-label">Questions</p>
-        <h2 class="title" id="faq-title">Straight answers</h2>
-        <div class="faq">
-          <details>
-            <summary>Where do the leads come from?</summary>
-            <p>Public records: county health department plan reviews and permits, state liquor license applications, and ownership changes. We collect them, sort them, and send you the ones in your county.</p>
-          </details>
-          <details>
-            <summary>What does "exclusive" mean?</summary>
-            <p>We sell each county to one company per category. If you're the hood cleaner for your county, no other hood cleaner gets those leads from us while you're subscribed. If you cancel, the spot opens up again.</p>
-          </details>
-          <details>
-            <summary>How many leads will I get?</summary>
-            <p>It depends on your county. Busy counties have new restaurants every week; quieter ones fewer. Ask us for a free sample of your county before you start, and you'll see the real numbers.</p>
-          </details>
-          <details>
-            <summary>Is my county available?</summary>
-            <p>Email us your county and category and we'll tell you whether the spot is open, along with a free sample of recent leads.</p>
-          </details>
-          <details>
-            <summary>Are the leads guaranteed to be accurate?</summary>
-            <p>They come from public records, which can change or be incomplete. Leads are provided as is, so check the details before you rely on them. See our <a href="/terms.html">Terms</a>.</p>
-          </details>
-          <details>
-            <summary>How do I cancel?</summary>
-            <p>Any time, in a couple of clicks, on the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a> (sign in with the email on your account). Or just email <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a>. There's no contract.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-  </main>
+    <h3>Where does the information come from?</h3>
+    <p>From each county's public health-permit records. A restaurant has to get a permit before it can serve food, and in many states a new owner has to get a new permit too. We check the records every week and send you what changed.</p>
 
-  <footer class="site-footer">
-    <div class="wrap">
-      <div><strong>Heartland Dispatch</strong><br>New restaurant leads for the vendors who serve them.</div>
-      <div>
-        <a href="mailto:coleeritter@gmail.com">coleeritter@gmail.com</a> &nbsp;&middot;&nbsp;
-        <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Manage billing</a> &nbsp;&middot;&nbsp;
-        <a href="/terms.html">Terms</a> &nbsp;&middot;&nbsp;
-        <a href="/privacy.html">Privacy</a>
-      </div>
-    </div>
-  </footer>
+    <h3>How many restaurants will I get?</h3>
+    <p>It depends on the county. Wake County, North Carolina, for example, usually has around 30 new food permits a month, counting food stands and food trucks as well as restaurants. Some weeks have more than others. If you'd like to see recent weeks before signing up, email us and we'll send a free sample.</p>
 
-  <div class="sticky-cta" id="stickyCta"><a class="btn btn-block" href="/restaurants.html">Start 14-day free trial</a></div>
+    <h3>What does "one company per trade" mean?</h3>
+    <p>Each county is sold to one company in each trade. As long as you subscribe, no other company in your trade gets your county's list from us. If you cancel, the spot opens up for someone else.</p>
 
-  <script>
-  (function () {
-    // Sticky CTA on phones: show after the hero button scrolls away
-    if ('IntersectionObserver' in window) {
-      var sticky = document.getElementById('stickyCta');
-      new IntersectionObserver(function (entries) {
-        var hero = entries[0];
-        sticky.classList.toggle('show', !hero.isIntersecting && hero.boundingClientRect.top < 0);
-      }).observe(document.getElementById('heroCta'));
-    }
-  })();
-  </script>
+    <h3 id="counties">Which counties do you cover?</h3>
+    <p>Right now: Wake County, North Carolina. We add counties as we confirm their permit records are published and up to date. Email us your county and trade and we'll tell you whether it's open or when it will be.</p>
+
+    <h3>Is the information always accurate?</h3>
+    <p>It comes directly from public records, which are sometimes late or incomplete. We pass it on as it is, so please check details before relying on them. More in our <a href="/terms.html">terms</a>.</p>
+
+    <h3>How do I cancel?</h3>
+    <p>On the <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">billing page</a>, using the email you signed up with. There is no contract.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="page">
+    <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a>
+    <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Billing</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/privacy.html">Privacy</a>
+  </div>
+</footer>
+
 </body>
 </html>
