@@ -1,49 +1,83 @@
-// Newsletter signup: adds the email to your Resend newsletter segment, then shows /subscribed.html.
-// Runs on Vercel. Environment variables (Vercel > Project > Settings > Environment Variables):
-//   RESEND_KEY         your Resend API key
-//   RESEND_SEGMENT_ID  the ID of your "Wake newsletter" segment in Resend
-//   FROM_EMAIL         optional, e.g. "Heartland Dispatch <cole@heartlanddispatch.app>" (for the signup alert)
-//   ADMIN_EMAIL        optional, where to send "new signup" alerts (your inbox)
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>You're on the list | Heartland Dispatch</title>
+<meta name="description" content="Your Heartland Dispatch trial has started.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#232427;--panel:#2c2d31;--line:#3a3b40;--text:#e6e6e6;--muted:#9a9ba0;--green:#4fb35c;--green-dark:#3f9a4b}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Fira Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--text)}
+  .page{max-width:760px;margin:0 auto;padding:0 22px}
+  header{background:#1b1c1f;border-bottom:1px solid var(--line)}
+  header .page{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px}
+  .name{font-weight:700;font-size:17px;color:#fff;text-decoration:none;letter-spacing:.2px}
+  header nav a{margin-left:22px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;text-decoration:none;color:var(--muted)}
+  header nav a:hover{color:#fff}
+  header nav a.trial{color:var(--green)}
+  h1{font-size:30px;line-height:1.3;margin:48px 0 18px;font-weight:600;color:#fff}
+  h2{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:#fff;margin:56px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  p{margin:0 0 16px}
+  .button{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:1.2px;padding:12px 18px;border-radius:3px;margin:6px 0 10px}
+  .button:hover{background:var(--green-dark)}
+  .small{font-size:13px;color:var(--muted)}
+  .sample{border:1px solid var(--line);border-radius:3px;margin:16px 0 8px;display:block;max-width:100%;height:auto}
+  ul{list-style:none;padding:0;margin:0 0 16px}
+  li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:500}
+  .faq h3{font-size:15px;font-weight:600;color:#fff;margin:26px 0 6px}
+  .faq p{color:#c9c9cc}
+  footer{background:var(--panel);margin-top:72px}
+  footer .page{padding-top:24px;padding-bottom:40px;font-size:14px;color:var(--muted)}
+  footer a{margin-right:18px;color:#d0d0d3;text-decoration:none}
+  footer a:hover{color:#fff}
+  @media (max-width:600px){h1{font-size:25px;margin-top:32px} header nav a:not(.trial){display:none}}
+  .legal h2{margin-top:40px}
+  .legal ul{list-style:disc;padding-left:20px}
+  .legal li{border:0;padding:4px 0;font-weight:400}
+  .note{background:var(--panel);border:1px solid var(--line);border-radius:3px;padding:16px 18px;margin:0 0 24px}
+  .steps{list-style:none;padding:0;counter-reset:s}
+  .steps li{padding:14px 0;border-bottom:1px solid var(--line);font-weight:400}
+  .steps strong{color:#fff}
+</style>
+</head>
+<body>
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+<header>
+  <div class="page">
+    <a class="name" href="/">Heartland Dispatch</a>
+    
+  </div>
+</header>
 
-module.exports = async (req, res) => {
-  if (req.method !== "POST") {
-    res.statusCode = 405; return res.end("Method not allowed");
-  }
-  const go = (path) => { res.statusCode = 303; res.setHeader("Location", path); res.end(); };
-
-  let body = req.body || {};
-  if (typeof body === "string") body = Object.fromEntries(new URLSearchParams(body));
-  const email = String(body.email || "").trim().toLowerCase();
-
-  if (body.website) return go("/subscribed.html");          // bot filled the hidden field
-  if (!EMAIL_RE.test(email) || email.length > 200) return go("/subscribed.html?error=1");
-
-  const key = process.env.RESEND_KEY, seg = process.env.RESEND_SEGMENT_ID;
-  if (!key || !seg) { console.error("Missing RESEND_KEY or RESEND_SEGMENT_ID"); return go("/subscribed.html?error=1"); }
-
-  try {
-    const r = await fetch("https://api.resend.com/contacts", {
-      method: "POST",
-      headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ email, unsubscribed: false, segments: [{ id: seg }] }),
-    });
-    if (!r.ok) {
-      const t = await r.text();
-      console.error("Resend contact error", r.status, t);
-      if (!/exist/i.test(t)) return go("/subscribed.html?error=1");   // already on the list counts as success
+<main class="page legal">
+  <h1>You're on the list.</h1>
+  <p>The free monthly roundup goes out on the first Monday of each month: how many restaurants opened in Wake County, a few examples, and which trade spots are still open.</p>
+  <p class="small">Add <strong>cole@heartlanddispatch.app</strong> to your contacts so it doesn't land in spam.</p>
+  <h2>Want every new restaurant, every week?</h2>
+  <p>The paid feed sends every new permit and ownership change in your county each Monday, with the address, phone number and a ready-to-send intro for your trade. One company per trade per county.</p>
+  <a class="button" href="STRIPE_PAYMENT_LINK">Start a 14-day free trial</a>
+  <p class="small">$400 a month after the trial. Cancel anytime.</p>
+  <script>
+    if (location.search.indexOf("error") > -1) {
+      document.querySelector("h1").textContent = "That didn't go through.";
+      document.querySelector("main p").innerHTML = 'Please <a href="/#newsletter">try again</a>, or email <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a> and we\'ll add you.';
     }
-    if (process.env.ADMIN_EMAIL && process.env.FROM_EMAIL) {
-      await fetch("https://api.resend.com/emails", {
-        method: "POST",
-        headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
-        body: JSON.stringify({ from: process.env.FROM_EMAIL, to: [process.env.ADMIN_EMAIL],
-          subject: "New newsletter signup", text: `${email} signed up for the free monthly roundup.` }),
-      }).catch(() => {});
-    }
-    return go("/subscribed.html");
-  } catch (e) {
-    console.error(e); return go("/subscribed.html?error=1");
-  }
-};
+  </script>
+</main>
+
+<footer>
+  <div class="page">
+    <a href="mailto:cole@heartlanddispatch.app">cole@heartlanddispatch.app</a>
+    <a href="https://billing.stripe.com/p/login/14AfZ94a49dg9bkcmA0sU00">Billing</a>
+    <a href="/terms.html">Terms</a>
+    <a href="/privacy.html">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>
